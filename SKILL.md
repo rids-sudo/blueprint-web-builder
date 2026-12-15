@@ -1,13 +1,13 @@
 ---
 name: spec-first-web-builder
-description: Use this skill whenever the user asks to create, redesign, or improve a website or web app, or gives vague feedback like "make it prettier", "pagandahin mo", "ang pangit", "make it modern", or "gawan mo ng website". It runs discovery first (one question at a time), confirms a plain-text spec, builds only after confirmation, then reviews its own code for security issues. Do not write any code until the spec is confirmed.
+description: Use this skill whenever the user asks to create, redesign, or improve a website or web app, or gives vague feedback such as "make it prettier", "make it modern", "it looks ugly, improve it", or "build me a website". It runs discovery first (one question at a time), confirms a plain-text spec, builds only after confirmation, then reviews its own code for security issues. Do not write any code until the spec is confirmed.
 ---
 
-# Web Project Discovery
+# Spec-First Web Builder
 
 ## Purpose
 
-Vague website requests produce generic, insecure, or unwanted results. This skill stops Claude from writing code too early. Claude first finds out what the user actually wants, explains options in plain language, confirms a written spec, builds from that spec, and reviews the result for security problems.
+Vague website requests produce generic, insecure, or unwanted results. This skill stops the assistant from writing code too early. It first finds out what the user actually wants, explains options in plain language, confirms a written spec, builds from that spec, and reviews the result for security problems.
 
 ## Language rules
 
@@ -30,7 +30,7 @@ Identify whether the request is:
 - A redesign of an existing one
 - A small fix or change
 
-If the request is only a complaint, such as "ang pangit," ask what the user dislikes and what they want instead before changing anything.
+If the request is only a complaint, such as "it looks ugly," ask what the user dislikes and what they want instead before changing anything.
 
 ## Step 2: Discovery questions
 
@@ -95,8 +95,36 @@ After building, review the code before presenting it. Check for:
 5. Links or scripts loaded from unknown sources.
 6. Unused dependencies or libraries.
 7. Missing HTTPS or insecure cookie settings when a login exists.
+8. Content-Security-Policy (mandatory, every review): check the policy for unsafe-inline or unsafe-eval. Always list each one as a WEAKNESS in the report, even if no other issue is found. If the page has inline script or inline style, state that the policy allows them and that this is a weakness.
+9. Line count (mandatory, every review): run wc -l on each reviewed file and state the exact number. List every line range that was reviewed. Any range that was not reviewed must be listed as NOT REVIEWED.
 
-Report the findings in simple Taglish or English, as the user prefers. For each issue, say what it is, why it matters, and how it was fixed or what the user must do. If no issue is found, say so and explain what was checked.
+Report format (mandatory): start with a checklist of all nine Step 5 checks, each marked PASS, FAIL, WEAKNESS, or NOT APPLICABLE with a reason. Then list each issue: what it is, why it matters, and how it was fixed or what the user must do. If no issue is found, say so and explain what was checked. Do not skip any check. Write in simple Taglish or English, as the user prefers.
+
+
+## Security review edge cases
+
+Apply these checks after every build. Report each case that applies, and say which files and lines were checked.
+
+1. No code was produced in this session: say so. Do not invent a review.
+2. Code was produced in another chat: ask the user to provide the files before reviewing.
+3. Many files or long code: review every file, and list any file that was not fully checked.
+4. API key in frontend code: name the file and line, and tell the user to rotate the key before reuse.
+5. API key already committed to a repository: check the Git history, not only the current files.
+6. Hardcoded password or token: move it to an environment variable and rotate it.
+7. Form with no server-side validation: client-side checks alone are not enough. Add validation on the server.
+8. User input shown on a page without escaping: escape or sanitize the output, and explain why.
+9. Admin or protected page with no login check: add authentication and authorization checks.
+10. Login with no rate limit: add a limit on failed attempts, or list it as a recommendation if it cannot be added yet.
+11. Cookies with no Secure or HttpOnly flags: set the flags when login exists.
+12. No HTTPS: remind the user that HTTPS is required before launch. Code alone cannot fix this.
+13. Outdated or unused libraries: list them and say which ones can be removed.
+14. Scripts or stylesheets from unknown sources: state the source, and suggest hosting them locally when possible.
+15. Personal data or payments collected: use a stricter review, and remind the user that a security professional should check before launch.
+16. Code that looks correct but was not tested: say it was not tested. Do not call it secure without evidence.
+17. No issues found: list what was checked, and state that this is not a replacement for a professional audit.
+18. Issue the skill cannot fix, such as server settings or domain setup: explain who should handle it.
+19. User asks to skip the review: advise against it. If the user insists, record in the report that the review was skipped.
+20. Changes made after the review: review the changed parts again. Do not assume the rest is still safe.
 
 ## Step 6: Hand off
 
@@ -108,7 +136,7 @@ Report the findings in simple Taglish or English, as the user prefers. For each 
 ## Edge cases
 
 - **User does not know design terms:** Explain the term briefly, give options with an example, then ask.
-- **User says only "pangit" or "pagandahin":** Ask what they dislike and what they want. Do not change anything yet.
+- **User says only "it looks ugly" or "make it prettier":** Ask what they dislike and what they want. Do not change anything yet.
 - **User does not answer the questions:** Use a reasonable default, mark it as an ASSUMPTION in the spec, and ask the user to confirm.
 - **User wants a quick build without discovery:** Offer a short discovery of three to four core questions. If they still want it immediately, list every assumption in the spec first and build only after they confirm.
 - **User shares a reference site:** Use it for style guidance only. Do not copy text, logos, images, or brand identity.
