@@ -127,4 +127,4 @@ Suggestions are welcome. Open an issue to describe what should change and the re
 
 ## License
 
-Not yet specified.
+MIT License. See the [LICENSE](LICENSE) file.
