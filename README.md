@@ -4,7 +4,7 @@ A skill for AI assistants that stops them from writing website or app code too e
 
 This repository contains the same skill packaged for three apps:
 
-- **Claude** (root folder)
+- **Claude** (`claude/` folder)
 - **ChatGPT** (`chatgpt/` folder)
 - **Gemini** (`gemini/` folder)
 
@@ -24,15 +24,20 @@ Vague requests such as "make a nice website" or "make it prettier" usually produ
 
 ```
 spec-first-web-builder/
-├── SKILL.md                          # Claude version
-├── README.md                         # This guide
+├── README.md                                # This guide
+├── claude/
+│   ├── README.txt                           # Claude install steps
+│   └── SKILL.md                             # Claude version
 ├── chatgpt/
-│   ├── plugin.json                   # ChatGPT plugin manifest
+│   ├── README.txt                           # ChatGPT install steps
+│   ├── plugin.json                          # ChatGPT plugin manifest
+│   ├── spec-first-web-builder-chatgpt.zip   # ZIP to upload to ChatGPT
 │   └── skills/
 │       └── spec-first-web-builder/
-│           └── SKILL.md              # ChatGPT skill
+│           └── SKILL.md                     # ChatGPT skill
 └── gemini/
-    └── SKILL.md                      # Gemini skill
+    ├── README.txt                           # Gemini install steps
+    └── SKILL.md                             # Gemini skill
 ```
 
 The `SKILL.md` files have the same content. Each folder is separate so each app gets the format it expects.
@@ -43,20 +48,20 @@ Download only the file for your app. Do not download the whole repository.
 
 | App | File to download | Where to upload it |
 |---|---|---|
-| Claude | `SKILL.md` (root folder) | Settings, then Capabilities, then Skills, then Add |
-| ChatGPT | `spec-first-web-builder-chatgpt.zip` (root folder) | Plugins, then Add, then New Plugin, then Choose file |
+| Claude | `claude/SKILL.md` | Settings, then Capabilities, then Skills, then Add |
+| ChatGPT | `chatgpt/spec-first-web-builder-chatgpt.zip` | Plugins, then Add, then New Plugin, then Choose file |
 | Gemini | `gemini/SKILL.md` | Customize, then Skills, then Upload skill |
 
 ### Claude
 
-1. Download `SKILL.md`.
+1. Download `claude/SKILL.md`.
 2. In Claude, go to **Settings**, then **Capabilities**, then **Skills**.
 3. Tap **Add**, then select the `SKILL.md` file.
 4. Confirm that the skill shows as **Added**.
 
 ### ChatGPT
 
-1. Download `spec-first-web-builder-chatgpt.zip`.
+1. Download `chatgpt/spec-first-web-builder-chatgpt.zip`.
 2. In ChatGPT, go to **Plugins**, then tap **Add**, then **New Plugin**.
 3. Tap **Choose file** and select the ZIP you downloaded.
 4. Tap **Add plugin**.
