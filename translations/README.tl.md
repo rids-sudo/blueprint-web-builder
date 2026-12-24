@@ -53,7 +53,7 @@ Early alpha. Nasubukan na sa chat ang bersyon ng Claude: tama ang unang tanong n
     │   │   └── plugin.json
     │   ├── blueprint-web-builder-claude.zip
     │   ├── logo.png
-    │   ├── README.txt
+    │   ├── README.md
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
@@ -85,11 +85,11 @@ Pareho ang laman ng `SKILL.md` sa bawat folder. Hiwalay ang mga folder para maku
 
 ## Installation
 
-I-download lang ang file para sa app mo. Huwag i-download ang buong repository. Ang bawat folder ay may `README.txt` na may install steps para sa app na iyon.
+I-download lang ang file para sa app mo. Huwag i-download ang buong repository. Ang bawat folder ay may `README` na may install steps para sa app na iyon.
 
 | App | File na i-upload | Install steps |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.md](../claude/README.md) |
 | ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
 | Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 

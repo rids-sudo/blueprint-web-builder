@@ -53,7 +53,7 @@ Version alpha précoce. La version Claude a été testée dans le chat : elle po
     │   │   └── plugin.json
     │   ├── blueprint-web-builder-claude.zip
     │   ├── logo.png
-    │   ├── README.txt
+    │   ├── README.md
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
@@ -85,11 +85,11 @@ Les `SKILL.md` de chaque dossier ont le même contenu. Chaque dossier est sépar
 
 ## Installation
 
-Téléchargez uniquement le fichier de votre application. Ne téléchargez pas tout le dépôt. Chaque dossier contient un `README.txt` avec les étapes d'installation de cette application.
+Téléchargez uniquement le fichier de votre application. Ne téléchargez pas tout le dépôt. Chaque dossier contient un `README` avec les étapes d'installation de cette application.
 
 | Application | Fichier à téléverser | Étapes d'installation |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.md](../claude/README.md) |
 | ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
 | Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 

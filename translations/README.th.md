@@ -53,7 +53,7 @@
     │   │   └── plugin.json
     │   ├── blueprint-web-builder-claude.zip
     │   ├── logo.png
-    │   ├── README.txt
+    │   ├── README.md
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
@@ -85,11 +85,11 @@
 
 ## การติดตั้ง
 
-ดาวน์โหลดเฉพาะไฟล์สำหรับแอปของคุณ อย่าดาวน์โหลดทั้งที่เก็บ แต่ละโฟลเดอร์มี `README.txt` ที่บอกขั้นตอนการติดตั้งของแอปนั้น
+ดาวน์โหลดเฉพาะไฟล์สำหรับแอปของคุณ อย่าดาวน์โหลดทั้งที่เก็บ แต่ละโฟลเดอร์มี `README` ที่บอกขั้นตอนการติดตั้งของแอปนั้น
 
 | แอป | ไฟล์ที่อัปโหลด | ขั้นตอนการติดตั้ง |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.md](../claude/README.md) |
 | ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
 | Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 

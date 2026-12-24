@@ -53,7 +53,7 @@
     │   │   └── plugin.json
     │   ├── blueprint-web-builder-claude.zip
     │   ├── logo.png
-    │   ├── README.txt
+    │   ├── README.md
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
@@ -85,11 +85,11 @@
 
 ## 安裝
 
-只下載你的應用程式所需的檔案，不要下載整個儲存庫。每個資料夾都有一個 `README.txt`，其中包含該應用程式的安裝步驟。
+只下載你的應用程式所需的檔案，不要下載整個儲存庫。每個資料夾都有一個 `README`，其中包含該應用程式的安裝步驟。
 
 | 應用程式 | 要上傳的檔案 | 安裝步驟 |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.md](../claude/README.md) |
 | ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
 | Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 

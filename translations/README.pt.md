@@ -53,7 +53,7 @@ Versão alfa inicial. A versão do Claude foi testada no chat: ela faz a primeir
     │   │   └── plugin.json
     │   ├── blueprint-web-builder-claude.zip
     │   ├── logo.png
-    │   ├── README.txt
+    │   ├── README.md
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
@@ -85,11 +85,11 @@ Os arquivos `SKILL.md` de cada pasta têm o mesmo conteúdo. Cada pasta é separ
 
 ## Instalação
 
-Baixe somente o arquivo do seu aplicativo. Não baixe o repositório inteiro. Cada pasta tem um `README.txt` com os passos de instalação daquele aplicativo.
+Baixe somente o arquivo do seu aplicativo. Não baixe o repositório inteiro. Cada pasta tem um `README` com os passos de instalação daquele aplicativo.
 
 | Aplicativo | Arquivo para enviar | Passos de instalação |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.md](../claude/README.md) |
 | ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
 | Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 

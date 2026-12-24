@@ -53,7 +53,7 @@ Phiên bản alpha sớm. Phiên bản Claude đã được thử nghiệm trong
     │   │   └── plugin.json
     │   ├── blueprint-web-builder-claude.zip
     │   ├── logo.png
-    │   ├── README.txt
+    │   ├── README.md
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
@@ -85,11 +85,11 @@ Các tệp `SKILL.md` trong mỗi thư mục có cùng nội dung. Mỗi thư m�
 
 ## Cài đặt
 
-Chỉ tải tệp dành cho ứng dụng của bạn. Đừng tải toàn bộ kho lưu trữ. Mỗi thư mục có một tệp `README.txt` chứa các bước cài đặt của ứng dụng đó.
+Chỉ tải tệp dành cho ứng dụng của bạn. Đừng tải toàn bộ kho lưu trữ. Mỗi thư mục có một tệp `README` chứa các bước cài đặt của ứng dụng đó.
 
 | Ứng dụng | Tệp cần tải lên | Các bước cài đặt |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.md](../claude/README.md) |
 | ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
 | Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 

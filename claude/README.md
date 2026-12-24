@@ -6,7 +6,7 @@ What is in this folder
 - .claude-plugin/plugin.json : the plugin settings (name, display name, version, author, logo)
 - logo.png : the logo for the plugin
 - skills/blueprint-web-builder/SKILL.md : the skill file (also inside the ZIP)
-- README.txt : these install steps
+- README.md : these install steps
 
 What to upload
 Upload the ZIP file only: blueprint-web-builder-claude.zip

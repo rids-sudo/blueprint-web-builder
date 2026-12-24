@@ -53,7 +53,7 @@ AIアシスタントが、ウェブサイトやアプリのコードを早すぎ
     │   │   └── plugin.json
     │   ├── blueprint-web-builder-claude.zip
     │   ├── logo.png
-    │   ├── README.txt
+    │   ├── README.md
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
@@ -85,11 +85,11 @@ AIアシスタントが、ウェブサイトやアプリのコードを早すぎ
 
 ## インストール
 
-各アプリに必要なファイルだけをダウンロードしてください。リポジトリ全体はダウンロードしないでください。各フォルダには、そのアプリのインストール手順を書いた `README.txt` があります。
+各アプリに必要なファイルだけをダウンロードしてください。リポジトリ全体はダウンロードしないでください。各フォルダには、そのアプリのインストール手順を書いた `README` があります。
 
 | アプリ | アップロードするファイル | インストール手順 |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.md](../claude/README.md) |
 | ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
 | Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 

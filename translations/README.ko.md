@@ -53,7 +53,7 @@ AI 어시스턴트가 웹사이트나 앱 코드를 너무 일찍 작성하지 �
     │   │   └── plugin.json
     │   ├── blueprint-web-builder-claude.zip
     │   ├── logo.png
-    │   ├── README.txt
+    │   ├── README.md
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
@@ -85,11 +85,11 @@ AI 어시스턴트가 웹사이트나 앱 코드를 너무 일찍 작성하지 �
 
 ## 설치
 
-각 앱에 필요한 파일만 다운로드하세요. 저장소 전체를 다운로드하지 마세요. 각 폴더에는 해당 앱의 설치 방법이 적힌 `README.txt`가 있습니다.
+각 앱에 필요한 파일만 다운로드하세요. 저장소 전체를 다운로드하지 마세요. 각 폴더에는 해당 앱의 설치 방법이 적힌 `README`가 있습니다.
 
 | 앱 | 업로드할 파일 | 설치 방법 |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.md](../claude/README.md) |
 | ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
 | Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 

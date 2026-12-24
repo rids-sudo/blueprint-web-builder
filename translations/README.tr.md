@@ -53,7 +53,7 @@ Erken alfa sürümü. Claude sürümü sohbette test edildi: doğru ilk soruyu s
     │   │   └── plugin.json
     │   ├── blueprint-web-builder-claude.zip
     │   ├── logo.png
-    │   ├── README.txt
+    │   ├── README.md
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
@@ -85,11 +85,11 @@ Her klasördeki `SKILL.md` dosyaları aynı içeriğe sahiptir. Her klasör ayr�
 
 ## Kurulum
 
-Yalnızca uygulamanız için olan dosyayı indirin. Tüm depoyu indirmeyin. Her klasörde, o uygulamanın kurulum adımlarını içeren bir `README.txt` bulunur.
+Yalnızca uygulamanız için olan dosyayı indirin. Tüm depoyu indirmeyin. Her klasörde, o uygulamanın kurulum adımlarını içeren bir `README` bulunur.
 
 | Uygulama | Yüklenecek dosya | Kurulum adımları |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.md](../claude/README.md) |
 | ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
 | Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 
