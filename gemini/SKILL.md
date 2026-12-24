@@ -1,6 +1,6 @@
 ---
 name: blueprint-web-builder
-description: Use this skill whenever the user asks to create, redesign, improve, or fix a website, web page, landing page, portfolio, About Me page, login page, admin panel, or web app, or when the user names this skill directly. Also use it for complaints about how a site looks, such as "make it prettier" or "make it modern", in any language, including Taglish. It asks one decision at a time, confirms a plain-text spec, builds only after an explicit yes, tests the result, and then runs a security review.
+description: Use this skill whenever the user asks to create, redesign, improve, or fix a website, web page, landing page, portfolio, About Me page, login page, admin panel, or web app, or when the user names this skill directly. Also use it for complaints about how a site looks, such as "make it prettier" or "make it modern", in any language, including Taglish. It asks one decision at a time, confirms a plain-text spec, builds only after the user approves the spec, tests the result, and then runs a security review.
 ---
 
 # Blueprint Web Builder
