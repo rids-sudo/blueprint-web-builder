@@ -1,18 +1,22 @@
 Blueprint Web Builder: Claude Version
 =====================================
 
-What is in this folder
+## What is in this folder
+
 - blueprint-web-builder-claude.zip : the package you upload to Claude
 - .claude-plugin/plugin.json : the plugin settings (name, display name, version, author, logo)
 - logo.png : the logo for the plugin
 - skills/blueprint-web-builder/SKILL.md : the skill file (also inside the ZIP)
 - README.md : these install steps
 
-What to upload
+## What to upload
+
 Upload the ZIP file only: blueprint-web-builder-claude.zip
+
 Do not upload SKILL.md or logo.png by themselves.
 
-How to install
+## How to install
+
 1. In Claude, go to the Plugins page from the left sidebar.
 2. Click Add, then choose the option to upload a plugin. It opens the "Upload a plugin" page
    (address: claude.ai/plugins/new/upload).
@@ -23,7 +27,10 @@ How to install
 
 Only upload plugins you trust, because Anthropic does not control what they do.
 
-How to test
+## How to test
+
 Start a new chat and send:
-  Build me a website for my store.
+
+> Build me a website for my store.
+
 Claude should ask one question first, not write code.
