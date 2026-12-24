@@ -18,7 +18,7 @@ How to install
    (address: claude.ai/plugins/new/upload).
 3. Drag blueprint-web-builder-claude.zip into the "Plugin file" box, or click the box and select the ZIP from this folder.
 4. Click Upload. The button stays grayed out until you choose a file.
-5. Open the plugin. Check that the title is "Blueprint Web Builder" and the version is v2.0.0.
+5. Open the plugin. Check that the title is "Blueprint Web Builder" and the version is v2.0.1.
 
 Only upload plugins you trust, because Anthropic does not control what they do.
 
