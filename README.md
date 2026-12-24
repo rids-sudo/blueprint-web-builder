@@ -8,7 +8,7 @@
 
 <p align="center">
 
-**English** · [日本語](translations/README.ja.md) · [简体中文](translations/README.zh.md) · [繁體中文](translations/README.zh-hant.md) · [한국어](translations/README.ko.md) · [Español](translations/README.es.md) · [Français](translations/README.fr.md) · [Italiano](translations/README.it.md) · [Tiếng Việt](translations/README.vi.md) · [Português](translations/README.pt.md) · [ไทย](translations/README.th.md) · [Türkçe](translations/README.tr.md)
+**English** · [日本語](translations/README.ja.md) · [简体中文](translations/README.zh.md) · [繁體中文](translations/README.zh-hant.md) · [한국어](translations/README.ko.md) · [Español](translations/README.es.md) · [Français](translations/README.fr.md) · [Italiano](translations/README.it.md) · [Tiếng Việt](translations/README.vi.md) · [Português](translations/README.pt.md) · [ไทย](translations/README.th.md) · [Türkçe](translations/README.tr.md) · [Tagalog](translations/README.tl.md)
 
 </p>
 
