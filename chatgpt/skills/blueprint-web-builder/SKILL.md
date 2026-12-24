@@ -80,6 +80,7 @@ Quick build: when the user asks for a quick build, ask questions 1, 3, 4, 6, 7, 
 ## Step 2A: Feature clarification
 
 Run this whenever the user names a feature, such as admin panel, login, contact form, booking, cart, search, or map. Do not build the feature yet.
+Before anything else, check whether the site purpose is known. If it is not, ask question 1 (purpose) first. Do not guess the store or site type from the feature name. Any guess must be labeled ASSUMPTION and confirmed by the user.
 
 1. Explain the feature in one or two plain sentences, with a simple example.
 2. List the parts this kind of feature usually includes.
