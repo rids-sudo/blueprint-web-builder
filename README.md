@@ -1,8 +1,10 @@
+<h3 align="center">AI Skills</h3>
+
 <p align="center">
   <img src="claude/logo.png" width="160" alt="Blueprint Web Builder logo">
 </p>
 
-# Blueprint Web Builder
+<h1 align="center">Blueprint Web Builder</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-early%20alpha-orange" alt="Status: early alpha">

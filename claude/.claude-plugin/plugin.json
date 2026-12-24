@@ -1,7 +1,7 @@
 {
   "name": "blueprint-web-builder",
   "displayName": "Blueprint Web Builder",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Asks clarifying questions before building a website or app, confirms a plain-text spec, then reviews the generated code for security issues.",
   "author": {
     "name": "Rids"
