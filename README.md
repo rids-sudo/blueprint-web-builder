@@ -1,4 +1,14 @@
+<p align="center">
+  <img src="claude/logo.png" width="160" alt="Blueprint Web Builder logo">
+</p>
+
 # Blueprint Web Builder
+
+<p align="center">
+  <img src="https://img.shields.io/badge/status-early%20alpha-orange" alt="Status: early alpha">
+  <img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT">
+  <img src="https://img.shields.io/badge/apps-Claude%20%7C%20ChatGPT%20%7C%20Gemini-lightgrey" alt="Works with Claude, ChatGPT, and Gemini">
+</p>
 
 A skill for AI assistants that stops them from writing website or app code too early. When a request is vague, the assistant asks one decision at a time, suggests options you may not have thought of, writes a plain-text spec for you to approve, builds only the approved spec, tests the result, and reviews its own code for security problems.
 
@@ -11,6 +21,10 @@ This repository contains the same skill packaged for three apps:
 ## Why this exists
 
 Vague requests such as "make a nice website" or "make it prettier" usually produce generic designs, unwanted animations, and insecure code. Common problems include API keys placed in frontend files, form inputs with no validation, and admin pages with no login check. This skill changes the process: discovery first, then approval, then build, then testing and security review.
+
+## Status
+
+Early alpha. The Claude version has been tested in chat: it asks the right first question, waits for approval, and does not write code too early. The ChatGPT and Gemini versions are still being tested. The security review has not yet been run on a generated website, so treat its output as a checklist, not a guarantee. This skill is not yet listed in the Claude plugin directory.
 
 ## What the skill does
 
