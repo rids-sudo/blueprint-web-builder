@@ -23,7 +23,7 @@ Vague requests such as "make a nice website" or "make it prettier" usually produ
 
 ## Repository structure
 
-    spec-first-web-builder/
+    blueprint-web-builder/
     ├── LICENSE
     ├── README.md
     ├── claude/
