@@ -1,8 +1,9 @@
-Spec-First Web Builder: Gemini Version
-======================================
+Blueprint Web Builder: Gemini Version
+=====================================
 
 What is in this folder
 - SKILL.md : the skill file for Gemini
+- README.txt : these install steps
 
 What to upload
 Upload SKILL.md only. Gemini does not accept ZIP files.
@@ -17,4 +18,4 @@ How to install
 How to test
 Start a new chat and send:
   Build me a website for my store.
-Gemini should ask a question first, not write code.
+Gemini should ask one question first, not write code.

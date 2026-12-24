@@ -1,6 +1,6 @@
-# Spec-First Web Builder
+# Blueprint Web Builder
 
-A skill for AI assistants that stops them from writing website or app code too early. When a request is vague, the assistant asks one question at a time about the design, content, features, and security needs, writes a plain-text spec for you to confirm, builds only after confirmation, and then reviews its own code for security problems.
+A skill for AI assistants that stops them from writing website or app code too early. When a request is vague, the assistant asks one decision at a time, suggests options you may not have thought of, writes a plain-text spec for you to approve, builds only the approved spec, tests the result, and reviews its own code for security problems.
 
 This repository contains the same skill packaged for three apps:
 
@@ -10,85 +10,69 @@ This repository contains the same skill packaged for three apps:
 
 ## Why this exists
 
-Vague requests such as "make a nice website" or "make it prettier" usually produce generic designs, unwanted animations, and insecure code. Common problems include API keys placed in frontend files, form inputs with no validation, and admin pages with no login check. This skill changes the process: discovery first, then confirmation, then build, then security review.
+Vague requests such as "make a nice website" or "make it prettier" usually produce generic designs, unwanted animations, and insecure code. Common problems include API keys placed in frontend files, form inputs with no validation, and admin pages with no login check. This skill changes the process: discovery first, then approval, then build, then testing and security review.
 
 ## What the skill does
 
-1. **Discovery:** Asks one question at a time about purpose, audience, pages, content, colors (hex codes), fonts, style, layout, animation, functionality, data, and security.
-2. **Explains options:** If you do not know a term, the assistant explains it with examples. For example, a marquee is text that scrolls continuously in one direction, while a looping animation is any movement that repeats.
-3. **Confirms the spec:** The assistant writes the full spec in plain text, marks every assumption, and waits for your confirmation.
-4. **Builds:** Follows the confirmed spec only. New features need your approval first.
-5. **Security review:** Checks for exposed API keys, unvalidated inputs, unprotected admin pages, script injection risks, and unnecessary dependencies, then reports each finding and how it was fixed.
+1. **Discovery:** Asks one decision per message about purpose, audience, pages, content, hosting, colors, fonts, style, motion, features, data, accessibility, and security.
+2. **Feature clarification:** When you name a feature, such as an admin panel or a login, the assistant explains it, recommends its usual parts, and asks which parts you want. Its own suggestions are marked INITIATIVE and are not used until you approve them.
+3. **Design resources:** Suggests design platforms only when you are unsure about the style or ask for ideas.
+4. **Spec approval:** Writes the full spec in plain text, lists every assumption, and waits for your approval. Approval can be given in any language.
+5. **Build:** Follows the approved spec only. The security baseline applies even in quick build mode.
+6. **Test and security review:** Runs the test list when it can and reports each result. Any test that cannot be run is marked NOT TESTED. Then it runs the security checklist.
 
 ## Repository structure
 
-```
-spec-first-web-builder/
-├── README.md                                # This guide
-├── claude/
-│   ├── README.txt                           # Claude install steps
-│   └── SKILL.md                             # Claude version
-├── chatgpt/
-│   ├── README.txt                           # ChatGPT install steps
-│   ├── plugin.json                          # ChatGPT plugin manifest
-│   ├── spec-first-web-builder-chatgpt.zip   # ZIP to upload to ChatGPT
-│   └── skills/
-│       └── spec-first-web-builder/
-│           └── SKILL.md                     # ChatGPT skill
-└── gemini/
-    ├── README.txt                           # Gemini install steps
-    └── SKILL.md                             # Gemini skill
-```
+    spec-first-web-builder/
+    ├── LICENSE
+    ├── README.md
+    ├── claude/
+    │   ├── .claude-plugin/
+    │   │   └── plugin.json
+    │   ├── blueprint-web-builder-claude.zip
+    │   ├── logo.png
+    │   ├── README.txt
+    │   └── skills/
+    │       └── blueprint-web-builder/
+    │           └── SKILL.md
+    ├── chatgpt/
+    │   ├── blueprint-web-builder-chatgpt.zip
+    │   ├── plugin.json
+    │   ├── README.txt
+    │   └── skills/
+    │       └── blueprint-web-builder/
+    │           └── SKILL.md
+    └── gemini/
+        ├── README.txt
+        └── SKILL.md
 
 The `SKILL.md` files have the same content. Each folder is separate so each app gets the format it expects.
 
 ## Installation
 
-Download only the file for your app. Do not download the whole repository.
+Download only the file for your app. Do not download the whole repository. Each folder has a `README.txt` with the install steps for that app.
 
-| App | File to download | Where to upload it |
+| App | File to upload | Install steps |
 |---|---|---|
-| Claude | `claude/SKILL.md` | Settings, then Capabilities, then Skills, then Add |
-| ChatGPT | `chatgpt/spec-first-web-builder-chatgpt.zip` | Plugins, then Add, then New Plugin, then Choose file |
-| Gemini | `gemini/SKILL.md` | Customize, then Skills, then Upload skill |
-
-### Claude
-
-1. Download `claude/SKILL.md`.
-2. In Claude, go to **Settings**, then **Capabilities**, then **Skills**.
-3. Tap **Add**, then select the `SKILL.md` file.
-4. Confirm that the skill shows as **Added**.
-
-### ChatGPT
-
-1. Download `chatgpt/spec-first-web-builder-chatgpt.zip`.
-2. In ChatGPT, go to **Plugins**, then tap **Add**, then **New Plugin**.
-3. Tap **Choose file** and select the ZIP you downloaded.
-4. Tap **Add plugin**.
-
-If you see an error about `plugin.json` or `skills/*/SKILL.md`, you selected the wrong ZIP. Use `spec-first-web-builder-chatgpt.zip`, not the repository ZIP.
-
-### Gemini
-
-1. Download `gemini/SKILL.md`.
-2. Open Gemini, go to **Customize**, then **Skills**, then **Upload skill**.
-3. Select the `SKILL.md` file.
-4. Tap **Continue**.
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](claude/README.txt) |
+| ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](chatgpt/README.txt) |
+| Gemini | `gemini/SKILL.md` | [gemini/README.txt](gemini/README.txt) |
 
 Gemini does not accept ZIP files. It only accepts `.md`, `.txt`, `.pdf`, `.csv`, and `.py` files.
+
 ## How to use
 
 After the skill is added, start with a vague request, for example:
 
 > Build me a website for my store.
 
-The assistant should reply with a question, not code. Answer one question at a time. When the assistant shows the spec, reply **yes** to start the build, or tell it what to change.
+The assistant should reply with a question, not code. Answer one question at a time. When the assistant shows the spec, reply with your approval (yes, oo, sige, ok, or any language) to start the build, or tell it what to change.
 
 To test the security review, ask after the build:
 
 > Review the code you made for security issues.
 
-## Example of a complete request
+## Example request
 
 > Build a one-page website for a milk tea shop called "Sago Lab" in Cebu. Audience: students and millennials. Sections: hero, menu (classic, fruit, seasonal), location, and contact form. Colors: #2B1B17 background and #F4C542 accent. Fonts: Playfair Display for headings, Inter for body text. Style: modern and bold with plenty of whitespace. Responsive on mobile. No API keys in frontend code. Validate the contact form before submitting. Before writing code, list your plan and assumptions.
 
