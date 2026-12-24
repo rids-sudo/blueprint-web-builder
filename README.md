@@ -8,7 +8,7 @@
 
 <p align="center">
 
-**English** · [日本語](README.ja.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-hant.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Português](README.pt.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md)
+**English** · [日本語](translations/README.ja.md) · [简体中文](translations/README.zh.md) · [繁體中文](translations/README.zh-hant.md) · [한국어](translations/README.ko.md) · [Español](translations/README.es.md) · [Français](translations/README.fr.md) · [Italiano](translations/README.it.md) · [Tiếng Việt](translations/README.vi.md) · [Português](translations/README.pt.md) · [ไทย](translations/README.th.md) · [Türkçe](translations/README.tr.md)
 
 </p>
 
@@ -64,9 +64,11 @@ Early alpha. The Claude version has been tested in chat: it asks the right first
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
-    └── gemini/
+    ├── gemini/
         ├── README.txt
         └── SKILL.md
+    └── translations/
+        └── README.<language>.md
 
 The `SKILL.md` files have the same content. Each folder is separate so each app gets the format it expects.
 

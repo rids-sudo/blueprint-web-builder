@@ -1,14 +1,14 @@
 <h3 align="center">AI Skills</h3>
 
 <p align="center">
-  <img src="claude/logo.png" width="160" alt="Blueprint Web Builder logo">
+  <img src="../claude/logo.png" width="160" alt="Blueprint Web Builder logo">
 </p>
 
 <h1 align="center">Blueprint Web Builder</h1>
 
 <p align="center">
 
-[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-hant.md) · [한국어](README.ko.md) · **Español** · [Français](README.fr.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Português](README.pt.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md)
+[English](../README.md) · [日本語](README.ja.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-hant.md) · [한국어](README.ko.md) · **Español** · [Français](README.fr.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Português](README.pt.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md)
 
 </p>
 
@@ -64,9 +64,11 @@ Versión alfa temprana. La versión de Claude se probó en el chat: hace la prim
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
-    └── gemini/
+    ├── gemini/
         ├── README.txt
         └── SKILL.md
+    └── translations/
+        └── README.<language>.md
 
 Todos los archivos `SKILL.md` tienen el mismo contenido. Cada carpeta está separada para que cada app reciba el formato que espera.
 
@@ -76,9 +78,9 @@ Descarga solo el archivo de tu app. No descargues todo el repositorio. Cada carp
 
 | App | Archivo que subir | Pasos de instalación |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](claude/README.txt) |
-| ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](chatgpt/README.txt) |
-| Gemini | `gemini/SKILL.md` | [gemini/README.txt](gemini/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
+| Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 
 Gemini no acepta archivos ZIP. Solo acepta archivos `.md`, `.txt`, `.pdf`, `.csv` y `.py`.
 
@@ -106,4 +108,4 @@ Las sugerencias son bienvenidas. Abre un issue para describir qué debería camb
 
 ## Licencia
 
-Licencia MIT. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+Licencia MIT. Consulta el archivo [LICENSE](../LICENSE) para más detalles.

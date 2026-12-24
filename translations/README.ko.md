@@ -1,14 +1,14 @@
 <h3 align="center">AI Skills</h3>
 
 <p align="center">
-  <img src="claude/logo.png" width="160" alt="Blueprint Web Builder logo">
+  <img src="../claude/logo.png" width="160" alt="Blueprint Web Builder logo">
 </p>
 
 <h1 align="center">Blueprint Web Builder</h1>
 
 <p align="center">
 
-[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-hant.md) · **한국어** · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Português](README.pt.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md)
+[English](../README.md) · [日本語](README.ja.md) · [简体中文](README.zh.md) · [繁體中文](README.zh-hant.md) · **한국어** · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Português](README.pt.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md)
 
 </p>
 
@@ -64,9 +64,11 @@ AI 어시스턴트가 웹사이트나 앱 코드를 너무 일찍 작성하지 �
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
-    └── gemini/
+    ├── gemini/
         ├── README.txt
         └── SKILL.md
+    └── translations/
+        └── README.<language>.md
 
 이 폴더들의 `SKILL.md` 파일은 모두 같은 내용입니다. 각 폴더를 분리해 두어서 각 앱이 원하는 형식을 받을 수 있습니다.
 
@@ -76,9 +78,9 @@ AI 어시스턴트가 웹사이트나 앱 코드를 너무 일찍 작성하지 �
 
 | 앱 | 업로드할 파일 | 설치 방법 |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](claude/README.txt) |
-| ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](chatgpt/README.txt) |
-| Gemini | `gemini/SKILL.md` | [gemini/README.txt](gemini/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
+| Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 
 Gemini는 ZIP 파일을 받지 않습니다. `.md`, `.txt`, `.pdf`, `.csv`, `.py` 파일만 받습니다.
 
@@ -106,4 +108,4 @@ Gemini는 ZIP 파일을 받지 않습니다. `.md`, `.txt`, `.pdf`, `.csv`, `.py
 
 ## 라이선스
 
-MIT 라이선스입니다. 자세한 내용은 [LICENSE](LICENSE) 파일을 참고하세요.
+MIT 라이선스입니다. 자세한 내용은 [LICENSE](../LICENSE) 파일을 참고하세요.

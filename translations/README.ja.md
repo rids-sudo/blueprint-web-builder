@@ -1,14 +1,14 @@
 <h3 align="center">AI Skills</h3>
 
 <p align="center">
-  <img src="claude/logo.png" width="160" alt="Blueprint Web Builder logo">
+  <img src="../claude/logo.png" width="160" alt="Blueprint Web Builder logo">
 </p>
 
 <h1 align="center">Blueprint Web Builder</h1>
 
 <p align="center">
 
-[English](README.md) · **日本語** · [简体中文](README.zh.md) · [繁體中文](README.zh-hant.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Português](README.pt.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md)
+[English](../README.md) · **日本語** · [简体中文](README.zh.md) · [繁體中文](README.zh-hant.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Português](README.pt.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md)
 
 </p>
 
@@ -64,9 +64,11 @@ AIアシスタントが、ウェブサイトやアプリのコードを早すぎ
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
-    └── gemini/
+    ├── gemini/
         ├── README.txt
         └── SKILL.md
+    └── translations/
+        └── README.<language>.md
 
 このフォルダの `SKILL.md` ファイルはすべて同じ内容です。各フォルダは分けて置いてあるので、それぞれのアプリが期待する形式を受け取れます。
 
@@ -76,9 +78,9 @@ AIアシスタントが、ウェブサイトやアプリのコードを早すぎ
 
 | アプリ | アップロードするファイル | インストール手順 |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](claude/README.txt) |
-| ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](chatgpt/README.txt) |
-| Gemini | `gemini/SKILL.md` | [gemini/README.txt](gemini/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
+| Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 
 Gemini は ZIP ファイルを受け付けません。受け付けるのは `.md`、`.txt`、`.pdf`、`.csv`、`.py` ファイルだけです。
 
@@ -106,4 +108,4 @@ Gemini は ZIP ファイルを受け付けません。受け付けるのは `.md
 
 ## ライセンス
 
-MIT ライセンスです。詳しくは [LICENSE](LICENSE) ファイルを参照してください。
+MIT ライセンスです。詳しくは [LICENSE](../LICENSE) ファイルを参照してください。

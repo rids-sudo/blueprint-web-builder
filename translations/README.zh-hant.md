@@ -1,14 +1,14 @@
 <h3 align="center">AI Skills</h3>
 
 <p align="center">
-  <img src="claude/logo.png" width="160" alt="Blueprint Web Builder logo">
+  <img src="../claude/logo.png" width="160" alt="Blueprint Web Builder logo">
 </p>
 
 <h1 align="center">Blueprint Web Builder</h1>
 
 <p align="center">
 
-[English](README.md) · [日本語](README.ja.md) · [简体中文](README.zh.md) · **繁體中文** · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Português](README.pt.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md)
+[English](../README.md) · [日本語](README.ja.md) · [简体中文](README.zh.md) · **繁體中文** · [한국어](README.ko.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Tiếng Việt](README.vi.md) · [Português](README.pt.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md)
 
 </p>
 
@@ -64,9 +64,11 @@
     │   └── skills/
     │       └── blueprint-web-builder/
     │           └── SKILL.md
-    └── gemini/
+    ├── gemini/
         ├── README.txt
         └── SKILL.md
+    └── translations/
+        └── README.<language>.md
 
 所有 `SKILL.md` 檔案內容相同。每個資料夾分開存放，讓每個應用程式都能取得它需要的格式。
 
@@ -76,9 +78,9 @@
 
 | 應用程式 | 要上傳的檔案 | 安裝步驟 |
 |---|---|---|
-| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](claude/README.txt) |
-| ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](chatgpt/README.txt) |
-| Gemini | `gemini/SKILL.md` | [gemini/README.txt](gemini/README.txt) |
+| Claude | `claude/blueprint-web-builder-claude.zip` | [claude/README.txt](../claude/README.txt) |
+| ChatGPT | `chatgpt/blueprint-web-builder-chatgpt.zip` | [chatgpt/README.txt](../chatgpt/README.txt) |
+| Gemini | `gemini/SKILL.md` | [gemini/README.txt](../gemini/README.txt) |
 
 Gemini 不接受 ZIP 檔案，只接受 `.md`、`.txt`、`.pdf`、`.csv` 和 `.py` 檔案。
 
@@ -106,4 +108,4 @@ Gemini 不接受 ZIP 檔案，只接受 `.md`、`.txt`、`.pdf`、`.csv` 和 `.p
 
 ## 授權
 
-MIT 授權。詳見 [LICENSE](LICENSE) 檔案。
+MIT 授權。詳見 [LICENSE](../LICENSE) 檔案。
