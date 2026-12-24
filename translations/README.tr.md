@@ -73,6 +73,11 @@ Erken alfa sürümü. Claude sürümü sohbette test edildi: doğru ilk soruyu s
         ├── README.it.md
         ├── README.ja.md
         ├── README.ko.md
+        ├── README.pt.md
+        ├── README.th.md
+        ├── README.tl.md
+        ├── README.tr.md
+        ├── README.vi.md
         ├── README.zh-hant.md
         └── README.zh.md
 

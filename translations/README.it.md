@@ -73,6 +73,11 @@ Versione alpha iniziale. La versione per Claude è stata testata in chat: pone l
         ├── README.it.md
         ├── README.ja.md
         ├── README.ko.md
+        ├── README.pt.md
+        ├── README.th.md
+        ├── README.tl.md
+        ├── README.tr.md
+        ├── README.vi.md
         ├── README.zh-hant.md
         └── README.zh.md
 

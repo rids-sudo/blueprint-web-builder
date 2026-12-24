@@ -65,10 +65,21 @@ AIアシスタントが、ウェブサイトやアプリのコードを早すぎ
     │       └── blueprint-web-builder/
     │           └── SKILL.md
     ├── gemini/
-        ├── README.txt
-        └── SKILL.md
+    │   ├── README.txt
+    │   └── SKILL.md
     └── translations/
-        └── README.<language>.md
+        ├── README.es.md
+        ├── README.fr.md
+        ├── README.it.md
+        ├── README.ja.md
+        ├── README.ko.md
+        ├── README.pt.md
+        ├── README.th.md
+        ├── README.tl.md
+        ├── README.tr.md
+        ├── README.vi.md
+        ├── README.zh-hant.md
+        └── README.zh.md
 
 このフォルダの `SKILL.md` ファイルはすべて同じ内容です。各フォルダは分けて置いてあるので、それぞれのアプリが期待する形式を受け取れます。
 

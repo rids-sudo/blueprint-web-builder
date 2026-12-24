@@ -65,10 +65,21 @@ Early alpha. The Claude version has been tested in chat: it asks the right first
     │       └── blueprint-web-builder/
     │           └── SKILL.md
     ├── gemini/
-        ├── README.txt
-        └── SKILL.md
+    │   ├── README.txt
+    │   └── SKILL.md
     └── translations/
-        └── README.<language>.md
+        ├── README.es.md
+        ├── README.fr.md
+        ├── README.it.md
+        ├── README.ja.md
+        ├── README.ko.md
+        ├── README.pt.md
+        ├── README.th.md
+        ├── README.tl.md
+        ├── README.tr.md
+        ├── README.vi.md
+        ├── README.zh-hant.md
+        └── README.zh.md
 
 The `SKILL.md` files have the same content. Each folder is separate so each app gets the format it expects.
 

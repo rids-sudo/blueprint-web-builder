@@ -65,10 +65,21 @@
     │       └── blueprint-web-builder/
     │           └── SKILL.md
     ├── gemini/
-        ├── README.txt
-        └── SKILL.md
+    │   ├── README.txt
+    │   └── SKILL.md
     └── translations/
-        └── README.<language>.md
+        ├── README.es.md
+        ├── README.fr.md
+        ├── README.it.md
+        ├── README.ja.md
+        ├── README.ko.md
+        ├── README.pt.md
+        ├── README.th.md
+        ├── README.tl.md
+        ├── README.tr.md
+        ├── README.vi.md
+        ├── README.zh-hant.md
+        └── README.zh.md
 
 所有 `SKILL.md` 檔案內容相同。每個資料夾分開存放，讓每個應用程式都能取得它需要的格式。
 

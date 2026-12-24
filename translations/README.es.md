@@ -65,10 +65,21 @@ Versión alfa temprana. La versión de Claude se probó en el chat: hace la prim
     │       └── blueprint-web-builder/
     │           └── SKILL.md
     ├── gemini/
-        ├── README.txt
-        └── SKILL.md
+    │   ├── README.txt
+    │   └── SKILL.md
     └── translations/
-        └── README.<language>.md
+        ├── README.es.md
+        ├── README.fr.md
+        ├── README.it.md
+        ├── README.ja.md
+        ├── README.ko.md
+        ├── README.pt.md
+        ├── README.th.md
+        ├── README.tl.md
+        ├── README.tr.md
+        ├── README.vi.md
+        ├── README.zh-hant.md
+        └── README.zh.md
 
 Todos los archivos `SKILL.md` tienen el mismo contenido. Cada carpeta está separada para que cada app reciba el formato que espera.
 

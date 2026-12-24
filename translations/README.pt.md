@@ -73,6 +73,11 @@ Versão alfa inicial. A versão do Claude foi testada no chat: ela faz a primeir
         ├── README.it.md
         ├── README.ja.md
         ├── README.ko.md
+        ├── README.pt.md
+        ├── README.th.md
+        ├── README.tl.md
+        ├── README.tr.md
+        ├── README.vi.md
         ├── README.zh-hant.md
         └── README.zh.md
 
