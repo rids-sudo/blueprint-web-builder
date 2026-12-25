@@ -23,7 +23,7 @@ Do not upload SKILL.md or logo.png by themselves.
 3. Drag blueprint-web-builder-claude.zip into the "Plugin file" box, or click the box and select the ZIP from this folder.
 4. Click Upload. The button stays grayed out until you choose a file.
    If the plugin is already added, uploading this ZIP replaces the old version.
-5. Open the plugin. Check that the title is "Blueprint Web Builder" and the version is v0.1.3.
+5. Open the plugin. Check that the title is "Blueprint Web Builder" and a version number is shown.
 
 Only upload plugins you trust, because Anthropic does not control what they do.
 

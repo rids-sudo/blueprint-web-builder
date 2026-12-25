@@ -48,6 +48,7 @@ Versión alfa temprana. La versión de Claude se probó en el chat: hace la prim
     blueprint-web-builder/
     ├── LICENSE
     ├── README.md
+    ├── VERSION
     ├── SECURITY.md
     ├── .github/
     │   └── workflows/

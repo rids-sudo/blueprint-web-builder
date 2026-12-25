@@ -48,6 +48,7 @@ Versione alpha iniziale. La versione per Claude è stata testata in chat: pone l
     blueprint-web-builder/
     ├── LICENSE
     ├── README.md
+    ├── VERSION
     ├── SECURITY.md
     ├── .github/
     │   └── workflows/

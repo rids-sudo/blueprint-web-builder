@@ -48,6 +48,7 @@ Early alpha. The Claude version has been tested in chat: it asks the right first
     blueprint-web-builder/
     ├── LICENSE
     ├── README.md
+    ├── VERSION
     ├── SECURITY.md
     ├── .github/
     │   └── workflows/

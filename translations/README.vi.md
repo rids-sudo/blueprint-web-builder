@@ -48,6 +48,7 @@ Phiên bản alpha sớm. Phiên bản Claude đã được thử nghiệm trong
     blueprint-web-builder/
     ├── LICENSE
     ├── README.md
+    ├── VERSION
     ├── SECURITY.md
     ├── .github/
     │   └── workflows/

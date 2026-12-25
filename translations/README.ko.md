@@ -48,6 +48,7 @@ AI 어시스턴트가 웹사이트나 앱 코드를 너무 일찍 작성하지 �
     blueprint-web-builder/
     ├── LICENSE
     ├── README.md
+    ├── VERSION
     ├── SECURITY.md
     ├── .github/
     │   └── workflows/

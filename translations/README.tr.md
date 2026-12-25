@@ -48,6 +48,7 @@ Erken alfa sürümü. Claude sürümü sohbette test edildi: doğru ilk soruyu s
     blueprint-web-builder/
     ├── LICENSE
     ├── README.md
+    ├── VERSION
     ├── SECURITY.md
     ├── .github/
     │   └── workflows/

@@ -48,6 +48,7 @@ Early alpha. Nasubukan na sa chat ang bersyon ng Claude: tama ang unang tanong n
     blueprint-web-builder/
     ├── LICENSE
     ├── README.md
+    ├── VERSION
     ├── SECURITY.md
     ├── .github/
     │   └── workflows/

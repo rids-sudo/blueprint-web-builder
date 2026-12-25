@@ -4,7 +4,7 @@
 Usage:
   python3 scripts/build.py --check            check only, change nothing
   python3 scripts/build.py                    copy SKILL.md, rebuild ZIPs, then check
-  python3 scripts/build.py --version 2.0.4    set the new version, then copy, rebuild, and check
+  python3 scripts/build.py --version 0.1.4    set the new version, then copy, rebuild, and check
 """
 
 import argparse
@@ -28,8 +28,9 @@ CHATGPT_PLUGIN = ROOT / "chatgpt" / "plugin.json"
 CLAUDE_LOGO = ROOT / "claude" / "logo.png"
 CLAUDE_ZIP = ROOT / "claude" / "blueprint-web-builder-claude.zip"
 CHATGPT_ZIP = ROOT / "chatgpt" / "blueprint-web-builder-chatgpt.zip"
+VERSION_FILE = ROOT / "VERSION"
 
-# Matches only the version value, for example: "version": "2.0.3"
+# Matches only the version value, for example: "version": "0.1.3"
 VERSION = re.compile(r'("version": ")([^"]+)(")')
 
 
@@ -42,6 +43,13 @@ def read_version(path):
     if len(found) != 1:
         sys.exit(f"{rel(path)}: expected one version line, found {len(found)}")
     return found[0][1]
+
+
+def read_version_file():
+    value = VERSION_FILE.read_text(encoding="utf-8").strip()
+    if not re.fullmatch(r"\d+\.\d+\.\d+", value):
+        sys.exit(f"{rel(VERSION_FILE)} must hold one version like 0.1.3, found {value!r}")
+    return value
 
 
 def set_version(path, new_version):
@@ -85,10 +93,11 @@ def check():
     for copy in COPIES:
         if not filecmp.cmp(SOURCE, copy, shallow=False):
             problems.append(f"{rel(copy)} differs from {rel(SOURCE)}")
-    claude_version = read_version(CLAUDE_PLUGIN)
-    chatgpt_version = read_version(CHATGPT_PLUGIN)
-    if claude_version != chatgpt_version:
-        problems.append(f"version mismatch: claude {claude_version}, chatgpt {chatgpt_version}")
+    expected = read_version_file()
+    for path in (CLAUDE_PLUGIN, CHATGPT_PLUGIN):
+        found = read_version(path)
+        if found != expected:
+            problems.append(f"{rel(path)} says {found}, but VERSION says {expected}")
     problems += zip_problems(CLAUDE_ZIP, {
         ".claude-plugin/plugin.json": CLAUDE_PLUGIN,
         "logo.png": CLAUDE_LOGO,
@@ -98,21 +107,23 @@ def check():
         "plugin.json": CHATGPT_PLUGIN,
         f"{SKILL_DIR}/SKILL.md": SOURCE,
     })
-    return problems, claude_version
+    return problems, expected
 
 
 def main():
     parser = argparse.ArgumentParser(description="Keep the skill copies, versions, and ZIP files in sync.")
     parser.add_argument("--check", action="store_true", help="check only; change nothing")
-    parser.add_argument("--version", help="new version for both plugin.json files, for example 2.0.4")
+    parser.add_argument("--version", help="new version for VERSION and both plugin.json files, for example 0.1.4")
     args = parser.parse_args()
 
     if not args.check:
         if args.version:
             if not re.fullmatch(r"\d+\.\d+\.\d+", args.version):
-                sys.exit("--version must look like 2.0.4")
+                sys.exit("--version must look like 0.1.4")
             set_version(CLAUDE_PLUGIN, args.version)
             set_version(CHATGPT_PLUGIN, args.version)
+            VERSION_FILE.write_text(args.version + "\n", encoding="utf-8")
+            print(f"Set version {args.version} in {rel(VERSION_FILE)}")
         for copy in COPIES:
             shutil.copyfile(SOURCE, copy)
             print(f"Copied {rel(SOURCE)} to {rel(copy)}")
