@@ -48,6 +48,10 @@ Early alpha. Nasubukan na sa chat ang bersyon ng Claude: tama ang unang tanong n
     blueprint-web-builder/
     ├── LICENSE
     ├── README.md
+    ├── SECURITY.md
+    ├── .github/
+    │   └── workflows/
+    │       └── check.yml
     ├── claude/
     │   ├── .claude-plugin/
     │   │   └── plugin.json
@@ -67,6 +71,8 @@ Early alpha. Nasubukan na sa chat ang bersyon ng Claude: tama ang unang tanong n
     ├── gemini/
     │   ├── README.txt
     │   └── SKILL.md
+    ├── scripts/
+    │   └── build.py
     └── translations/
         ├── README.es.md
         ├── README.fr.md

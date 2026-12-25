@@ -48,6 +48,10 @@ Early alpha. The Claude version has been tested in chat: it asks the right first
     blueprint-web-builder/
     ├── LICENSE
     ├── README.md
+    ├── SECURITY.md
+    ├── .github/
+    │   └── workflows/
+    │       └── check.yml
     ├── claude/
     │   ├── .claude-plugin/
     │   │   └── plugin.json
@@ -67,6 +71,8 @@ Early alpha. The Claude version has been tested in chat: it asks the right first
     ├── gemini/
     │   ├── README.txt
     │   └── SKILL.md
+    ├── scripts/
+    │   └── build.py
     └── translations/
         ├── README.es.md
         ├── README.fr.md

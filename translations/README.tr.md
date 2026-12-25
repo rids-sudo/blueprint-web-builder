@@ -48,6 +48,10 @@ Erken alfa sürümü. Claude sürümü sohbette test edildi: doğru ilk soruyu s
     blueprint-web-builder/
     ├── LICENSE
     ├── README.md
+    ├── SECURITY.md
+    ├── .github/
+    │   └── workflows/
+    │       └── check.yml
     ├── claude/
     │   ├── .claude-plugin/
     │   │   └── plugin.json
@@ -67,6 +71,8 @@ Erken alfa sürümü. Claude sürümü sohbette test edildi: doğru ilk soruyu s
     ├── gemini/
     │   ├── README.txt
     │   └── SKILL.md
+    ├── scripts/
+    │   └── build.py
     └── translations/
         ├── README.es.md
         ├── README.fr.md

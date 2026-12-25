@@ -48,6 +48,10 @@ Version alpha précoce. La version Claude a été testée dans le chat : elle po
     blueprint-web-builder/
     ├── LICENSE
     ├── README.md
+    ├── SECURITY.md
+    ├── .github/
+    │   └── workflows/
+    │       └── check.yml
     ├── claude/
     │   ├── .claude-plugin/
     │   │   └── plugin.json
@@ -67,6 +71,8 @@ Version alpha précoce. La version Claude a été testée dans le chat : elle po
     ├── gemini/
     │   ├── README.txt
     │   └── SKILL.md
+    ├── scripts/
+    │   └── build.py
     └── translations/
         ├── README.es.md
         ├── README.fr.md
