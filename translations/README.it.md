@@ -102,6 +102,8 @@ Scarica solo il file per la tua app. Non scaricare l'intero repository. Ogni car
 
 Gemini non accetta file ZIP. Accetta solo file `.md`, `.txt`, `.pdf`, `.csv` e `.py`.
 
+I file confezionati e i checksum di ogni versione sono disponibili nella pagina Releases di questo repository.
+
 ## Come usarla
 
 Dopo aver aggiunto l'abilità, inizia con una richiesta vaga, per esempio:

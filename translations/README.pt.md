@@ -102,6 +102,8 @@ Baixe somente o arquivo do seu aplicativo. Não baixe o repositório inteiro. Ca
 
 O Gemini não aceita arquivos ZIP. Ele aceita somente arquivos `.md`, `.txt`, `.pdf`, `.csv` e `.py`.
 
+Os arquivos empacotados e as somas de verificação de cada versão estão na página Releases deste repositório.
+
 ## Como usar
 
 Depois de adicionar a habilidade, comece com um pedido vago, por exemplo:

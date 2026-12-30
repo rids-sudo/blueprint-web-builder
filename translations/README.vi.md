@@ -102,6 +102,8 @@ Chỉ tải tệp dành cho ứng dụng của bạn. Đừng tải toàn bộ k
 
 Gemini không chấp nhận tệp ZIP. Gemini chỉ chấp nhận tệp `.md`, `.txt`, `.pdf`, `.csv` và `.py`.
 
+Các tệp đóng gói và checksum của từng phiên bản nằm trên trang Releases của kho lưu trữ này.
+
 ## Cách sử dụng
 
 Sau khi thêm kỹ năng, hãy bắt đầu bằng một yêu cầu mơ hồ, ví dụ:

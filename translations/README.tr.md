@@ -102,6 +102,8 @@ Yalnızca uygulamanız için olan dosyayı indirin. Tüm depoyu indirmeyin. Her 
 
 Gemini ZIP dosyalarını kabul etmez. Yalnızca `.md`, `.txt`, `.pdf`, `.csv` ve `.py` dosyalarını kabul eder.
 
+Her sürümün paketlenmiş dosyaları ve sağlama toplamları bu deponun Releases sayfasında.
+
 ## Nasıl kullanılır
 
 Beceriyi ekledikten sonra belirsiz bir istekle başlayın, örneğin:

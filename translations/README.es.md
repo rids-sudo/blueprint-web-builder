@@ -102,6 +102,8 @@ Descarga solo el archivo de tu app. No descargues todo el repositorio. Cada carp
 
 Gemini no acepta archivos ZIP. Solo acepta archivos `.md`, `.txt`, `.pdf`, `.csv` y `.py`.
 
+Los archivos empaquetados y las sumas de verificación de cada versión están en la página Releases de este repositorio.
+
 ## Cómo usarla
 
 Después de añadir la habilidad, empieza con una petición vaga, por ejemplo:

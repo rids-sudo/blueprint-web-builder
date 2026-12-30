@@ -102,6 +102,8 @@ Téléchargez uniquement le fichier de votre application. Ne téléchargez pas t
 
 Gemini n'accepte pas les fichiers ZIP. Il accepte seulement les fichiers `.md`, `.txt`, `.pdf`, `.csv` et `.py`.
 
+Les fichiers empaquetés et les sommes de contrôle de chaque version sont disponibles sur la page Releases de ce dépôt.
+
 ## Utilisation
 
 Une fois la compétence ajoutée, commencez par une demande vague, par exemple :

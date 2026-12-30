@@ -102,6 +102,8 @@ I-download lang ang file para sa app mo. Huwag i-download ang buong repository. 
 
 Hindi tumatanggap ng ZIP ang Gemini. `.md`, `.txt`, `.pdf`, `.csv`, at `.py` lang ang tinatanggap nito.
 
+Ang mga naka-package na file at checksum ng bawat version ay nasa Releases page ng repository na ito.
+
 ## Paano gamitin
 
 Pagkatapos maidagdag ang skill, magsimula sa malabong request, halimbawa:
