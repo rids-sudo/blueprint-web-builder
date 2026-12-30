@@ -102,6 +102,8 @@ Download only the file for your app. Do not download the whole repository. Each 
 
 Gemini does not accept ZIP files. It only accepts `.md`, `.txt`, `.pdf`, `.csv`, and `.py` files.
 
+Packaged files and checksums for each version are on the Releases page of this repository.
+
 ## How to use
 
 After the skill is added, start with a vague request, for example:
