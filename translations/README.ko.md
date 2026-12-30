@@ -72,13 +72,6 @@ AI 어시스턴트가 웹사이트나 앱 코드를 너무 일찍 작성하지 �
     ├── gemini/
     │   ├── README.txt
     │   └── SKILL.md
-    ├── release/
-    │   └── V0.1.4/
-    │       ├── blueprint-web-builder-chatgpt.zip
-    │       ├── blueprint-web-builder-claude.zip
-    │       ├── gemini-SKILL.md
-    │       ├── README.md
-    │       └── SHA256SUMS.txt
     ├── scripts/
     │   └── build.py
     └── translations/

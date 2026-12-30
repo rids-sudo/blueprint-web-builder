@@ -72,13 +72,6 @@ Early alpha. Nasubukan na sa chat ang bersyon ng Claude: tama ang unang tanong n
     ├── gemini/
     │   ├── README.txt
     │   └── SKILL.md
-    ├── release/
-    │   └── V0.1.4/
-    │       ├── blueprint-web-builder-chatgpt.zip
-    │       ├── blueprint-web-builder-claude.zip
-    │       ├── gemini-SKILL.md
-    │       ├── README.md
-    │       └── SHA256SUMS.txt
     ├── scripts/
     │   └── build.py
     └── translations/
