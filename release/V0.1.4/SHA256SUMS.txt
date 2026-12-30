@@ -1,0 +1,3 @@
+f6bca0893d1cbfb66b3a4a0134b26537ab6d74068d7868a9a593f8a3e8a8a1fc  blueprint-web-builder-claude.zip
+475073619e17634dbe764ed4ff680c6006b36c394dc4126158a596d941c6a9da  blueprint-web-builder-chatgpt.zip
+748aecd5d2373f53d8b650fb6761ca01075100b07c6cf8eb0a8d305e7acdb7c5  gemini-SKILL.md

@@ -72,6 +72,13 @@ Versión alfa temprana. La versión de Claude se probó en el chat: hace la prim
     ├── gemini/
     │   ├── README.txt
     │   └── SKILL.md
+    ├── release/
+    │   └── V0.1.4/
+    │       ├── blueprint-web-builder-chatgpt.zip
+    │       ├── blueprint-web-builder-claude.zip
+    │       ├── gemini-SKILL.md
+    │       ├── README.md
+    │       └── SHA256SUMS.txt
     ├── scripts/
     │   └── build.py
     └── translations/
